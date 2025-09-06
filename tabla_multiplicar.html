@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taller Algoritmos - SENA</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header>
+    <img src="img/logo-sena.png" alt="Logo SENA" width="80">
+    <h1>Taller de Algoritmos - SENA</h1>
+  </header>
+
+  <main class="contenedor">
+    <h2>Tabla de Multiplicar</h2>
+    <label for="numero">Ingrese un número:</label>
+    <input type="number" id="numero" placeholder="Ejemplo: 5">
+    <button onclick="generarTabla()">Generar Tabla</button>
+
+    <div class="tabla-container">
+      <table id="tabla"></table>
+    </div>
+
+    <hr>
+
+    <h2>Operaciones</h2>
+    <label for="operacion">Escribe una operación:</label>
+    <input type="text" id="operacion" placeholder="Ejemplo: 4*5">
+    <button onclick="calcularOperacion()">Calcular</button>
+    <button class="btn-volver" onclick="volverAtras()">⬅ Volver al Inicio</button>
+
+    <p id="resultado"></p>
+  </main>
+
+  <footer>
+    <p>Proyecto académico - SENA ADS 2025</p>
+  </footer>
+
+  <script src="js/tabla_multiplicar.js"></script>
+</body>
+</html>
